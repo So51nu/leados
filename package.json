@@ -1,0 +1,17 @@
+{
+  "name": "leados-google-worker-eacces-fixed",
+  "version": "5.2.0",
+  "description": "LeadOS Google Maps worker with Playwright EACCES install fix",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "cors": "^2.8.5",
+    "playwright": "^1.55.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
