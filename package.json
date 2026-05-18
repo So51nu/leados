@@ -1,7 +1,7 @@
 {
-  "name": "leados-google-worker-eacces-fixed",
-  "version": "5.2.0",
-  "description": "LeadOS Google Maps worker with Playwright EACCES install fix",
+  "name": "leados-google-maps-parallel-worker-v7",
+  "version": "11.0.0",
+  "description": "LeadOS Google Maps Parallel Worker V7 - single endpoint with 5 internal parallel workers",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
